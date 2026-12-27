@@ -1,5 +1,5 @@
-dd385ecdb430ec0cd65501062d4fe9b40e2875eae1bdc42addb123dfd4566925  RAAD-Shield-1.3-Android.apk
-c2c60f313feb1dc4991132381469e4cc58d01eba6c9f0a13eec88fbd116fc351  RAAD-Shield-1.3-Source.zip
-f8fae9538b9e5526b31acddbe4f88c622e7e39ba19aebae23fd28d9250d67874  RAAD-Shield-1.3-Windows-x64.exe
-4d5315a3e28aa02e87d5e175f97da2450ead8722f3682d5af7a7d6362b804c30  RAAD-Shield-1.3-Windows.zip
+bb7e85a11dd70bfe32c46b88d56d7c2e0d388a641c38982bbec23e17555c1a79  RAAD-Shield-1.4-Android.apk
+f86ee3de2ba961a1f10c366b725519a6b5a894503de461adcd4079ce5de3e7a6  RAAD-Shield-1.4-Source.zip
+6d8b253b84c26da7e5b49e57cf4d5881577b760c85efbf5ed07bad4310022fef  RAAD-Shield-1.4-Windows-x64.exe
+57a966ab9a35142b73469446a5efa20a1af171b89e1f014472a5cd13cb0e1a4b  RAAD-Shield-1.4-Windows.zip
 8204e598c20a780ff9b8dec8b563fe4ff47952c23d28c6b9acab901b71f13a24  RAAD-Shield-Family.mobileconfig
