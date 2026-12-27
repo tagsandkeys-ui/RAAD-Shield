@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>HTTPS</string>
+				<key>ServerAddresses</key>
+				<array>
+					<string>94.140.14.15</string>
+					<string>94.140.15.16</string>
+					<string>2a10:50c0::bad1:ff</string>
+					<string>2a10:50c0::bad2:ff</string>
+				</array>
+				<key>ServerURL</key>
+				<string>https://family.adguard-dns.com/dns-query</string>
+			</dict>
+			<key>PayloadDescription</key>
+			<string>Public encrypted DNS supplied by AdGuard.</string>
+			<key>PayloadDisplayName</key>
+			<string>AdGuard Family DNS</string>
+			<key>PayloadIdentifier</key>
+			<string>tv.raad.shield.family.dns</string>
+			<key>PayloadOrganization</key>
+			<string>RAAD Shield</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>C6918A7D-A511-404A-A20E-CA280A33D409</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Routes system DNS queries over HTTPS to AdGuard Family for ad, tracker and adult-domain filtering. The DNS operator receives your DNS queries. Remove this profile to undo the change.</string>
+	<key>PayloadDisplayName</key>
+	<string>RAAD Shield • Family DNS</string>
+	<key>PayloadIdentifier</key>
+	<string>tv.raad.shield.family</string>
+	<key>PayloadOrganization</key>
+	<string>RAAD Shield</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>1FB63453-DF40-4E73-B321-E7EB641A2CA0</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>

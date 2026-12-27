@@ -1,0 +1,50 @@
+# RAAD Shield
+
+Filter domain requests on Android phones, tablets, Google TV, Windows PCs and iPhones. Choose a download for your device below. Each device keeps its own settings.
+
+## Download version 1.3
+
+| Device | Download | What you get |
+| --- | --- | --- |
+| iPhone or iPad | [Family DNS profile](https://github.com/tagsandkeys-ui/RAAD-Shield/releases/download/v1.3/RAAD-Shield-Family.mobileconfig) | System DNS filtering through AdGuard Family |
+| Android phone, tablet or Google TV | [Android APK](https://github.com/tagsandkeys-ui/RAAD-Shield/releases/download/v1.3/RAAD-Shield-1.3-Android.apk) | Local VPN filter for Android 7 and later |
+| Windows 10 or 11 on Intel or AMD | [Windows x64 executable](https://github.com/tagsandkeys-ui/RAAD-Shield/releases/download/v1.3/RAAD-Shield-1.3-Windows-x64.exe) | Web proxy and a local dashboard |
+| Windows on ARM64, x64 or x86 | [All Windows versions](https://github.com/tagsandkeys-ui/RAAD-Shield/releases/download/v1.3/RAAD-Shield-1.3-Windows.zip) | Three executables, setup guide and license notices |
+| Developers | [Full source archive](https://github.com/tagsandkeys-ui/RAAD-Shield/releases/download/v1.3/RAAD-Shield-1.3-Source.zip) | Android, Windows and iOS projects, tests, blocklists and build notes |
+
+[All release files](https://github.com/tagsandkeys-ui/RAAD-Shield/releases/tag/v1.3) · [SHA-256 checksums](SHA256SUMS.txt)
+
+## Start on your device
+
+### iPhone and iPad
+
+1. Open the Family DNS profile link in Safari. If it saves as a file, open it from Downloads. Allow the profile download when prompted.
+2. Open **Settings → Profile Downloaded** within eight minutes. Review the unsigned **RAAD Shield • Family DNS** profile. It contains a single AdGuard Family DNS setting and no root certificate or device management enrollment.
+3. If you trust the provider, tap **Install** and follow the prompts. Under **Settings → General → VPN & Device Management → DNS**, check that AdGuard Family DNS is selected.
+4. Open the [AdGuard test page](https://adguard.com/en/test.html) and check the **AdGuard DNS** result. To remove the profile, go to **Settings → General → VPN & Device Management** and select the profile.
+
+The profile sends system DNS lookups to AdGuard Family over HTTPS to filter ads, trackers and adult domains. It has no app icon, request dashboard or per-app rules. VPNs and apps that use their own resolvers can bypass it. The native iOS app and Safari extension are available as Xcode source only. They require Apple signing.
+
+### Android and Google TV
+
+Install the APK and select **Start filtering**. Review the Android VPN prompt, then select **Run check**. Starting RAAD Shield replaces another active VPN in the same Android profile. Traffic still uses your normal internet connection. The filter does not change your location or public IP.
+
+Browse domain activity, all-time Top 500 lists and request counts. Select a domain to set an allow or block rule. App attribution requires Android 10 or later and can be unavailable for some requests. Automatic startup depends on device settings and VPN approval. Some encrypted traffic and direct IP connections cannot be classified.
+
+### Windows
+
+Choose one executable for your processor. The Windows executables are unsigned. Review the source before use. Run as a standard user, then choose **Start filtering** in the dashboard. This changes the web proxy for your Windows account. Applications that ignore the system proxy can bypass the filter. Choose **Stop & exit** before removing the program.
+
+## Privacy and test coverage
+
+Domain requests can include background activity. They do not prove that someone visited a website. Protect local history and keep the Windows dashboard URL private. Review each platform's README and verification notes before deploying. This release has limited device testing.
+
+## Build and license
+
+Extract **RAAD-Shield-1.3-Source.zip** and open the README in the relevant directory.
+
+- **android** contains the Java interface, Go network engine, native build scripts and tests. Use your own signing credentials.
+- **windows** contains the Go service, dashboard, bundled lists and tests.
+- **iphone** contains the Xcode project, SwiftUI app, Safari content blocker and setup instructions.
+
+RAAD Shield is distributed under [GNU GPL v3](LICENSE). Third-party code and blocklists retain their own licenses. See the platform credits and notices in the source archive.
